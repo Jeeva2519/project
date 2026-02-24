@@ -1,0 +1,27 @@
+*{
+    margin:0%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+#header{
+    background-color: rgba(168, 199, 168, 0.925);
+    padding: 10px;
+    text-align: center;
+    height: 29px;
+
+    
+}
+#header h5{
+    margin-top: 5px;
+}
+
+#container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    
+    
+    
+    
+}
